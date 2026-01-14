@@ -1,0 +1,4 @@
+project_id = "eddobscreleasgpevqll"
+
+[functions.create-checkout-session]
+verify_jwt = true
